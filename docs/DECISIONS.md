@@ -194,3 +194,24 @@ Added by Claude: Later the same day Juan made the Hibiscus Club repository publi
 ### No sideways scrolling on phones
 
 Added by Claude: Content must fit the screen on its own; the root clip is only a safety net. `html` and `body` both use `overflow-x: clip` (not `hidden`, which would break the sticky header), because iOS Safari does not apply the body’s value to touch scrolling. The smoke test measures elements rather than the page width, since the clip would hide a regression from a page-width check.
+
+## 2026-12-12
+
+### Aimed at AI engineering roles
+
+Added by Claude: Juan wants the site to appeal to AI companies and chose “all site edits” from a review doc. The rule that the projects page lists LynStore and Hibiscus Club only is replaced: Vulkra, his AI fitness planner, now leads, because it's the clearest proof of AI work he can show.
+
+Added by Claude: Nothing about GoDaddy was added beyond what was already there. The GoDaddy roles still have no bullets, because the duties are unknown and are not invented; Juan supplies them (ROADMAP, TODO(content) 1).
+
+### Vulkra case study
+
+Added by Claude: Every fact on the case study comes from the Vulkra repo (README, CLAUDE.md, `evals/README.md`, `evals/results/`) or vulkra.app. Eval numbers are copied from the aggregate result files and labelled as stand-in runs, as the Vulkra repo labels them. No real person's data is used. Model names are left out; the page says “a second Claude model”. The repository is private, so the card has no Code link and the page offers a walkthrough instead.
+
+### Lineup
+
+Added by Claude: The lineup now shows the AI tools Juan uses in Vulkra (the Claude API, evals with a judge model, Supabase) in place of HTML, CSS, Bootstrap, and JavaScript, which moved to the bench. No RAG or embeddings: Vulkra doesn't use them, so they aren't claimed. The fit lines still describe the tool, not a skill level.
+
+### Share image
+
+Added by Claude: Social previews used the 32-pixel favicon, which shows as a blank or tiny card. `public/og.png` is a 1200x630 image in the dark palette with the name, “Senior Software Engineer”, and one line on AI work, and no employer name, matching the page title rule. It is rendered once by `scripts/og-image.mjs` with sharp, which is already a dev dependency.
+

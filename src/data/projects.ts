@@ -1,5 +1,6 @@
 /**
  * The only projects Juan wants on the site.
+ * Vulkra is his AI fitness planner and leads the list, with a case study at /projects/vulkra (its repo is private, so no Code link).
  * LynStore is the shipped freelance site. Hibiscus Club is his browser game, linked to the live game and its public repository.
  * Devsu client work stays in the experience log, not here.
  */
@@ -71,6 +72,21 @@ export const openSource: OpenSourceItem[] = [
 ];
 
 export const projects: Project[] = [
+  {
+    slug: 'vulkra',
+    name: 'Vulkra',
+    role: 'Personal project',
+    language: 'TypeScript · Claude API',
+    featured: true,
+    image: '/images/projects/vulkra.webp',
+    imageAlt: 'The Vulkra home page, “Your scan. Your plan. In minutes.”, next to a sample day of meals and a workout',
+    summary:
+      'An AI fitness and nutrition planner. People share body-scan results, confirm every number, and get a verified plan for meals, training, cardio, and recovery. Claude reads and writes, code computes every target and checks every plan, and a second model reviews each one before anyone sees it.',
+    links: [
+      { label: 'Case study', href: '/projects/vulkra' },
+      { label: 'Live', href: 'https://vulkra.app' },
+    ],
+  },
   {
     slug: 'lynstore',
     name: 'LynStore',

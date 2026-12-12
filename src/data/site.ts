@@ -5,7 +5,7 @@ export const identity = {
   name: 'Juan Sebastián Mendoza',
   givenName: 'Juan Sebastián',
   familyName: 'Mendoza',
-  role: 'Software Engineer / AI @GoDaddy',
+  role: 'Senior Software Engineer at GoDaddy',
   /** Browser tab and share title. No employer name, per Juan. */
   titleRole: 'Software Engineer',
   location: 'Colombia',
@@ -17,7 +17,7 @@ export const identity = {
   linkedin: 'https://www.linkedin.com/in/juan-sebastian-mendoza-perez',
   /** Verbatim GitHub profile bio, snapshot 2026-10-28. */
   githubBio: 'Software Developer specialized in Front End | TypeScript, React, AWS.',
-  headline: 'Software Engineer / AI @GoDaddy',
+  headline: 'Senior Software Engineer at GoDaddy. I build AI products people can trust.',
   description:
-    'Juan Sebastián Mendoza is a software engineer at GoDaddy in Colombia. React, TypeScript, AWS, and Node.js.',
+    'Juan Sebastián Mendoza is a senior software engineer at GoDaddy in Colombia who builds AI features end to end, from the interface to the evals. React, TypeScript, Node.js, and the Claude API.',
 } as const;

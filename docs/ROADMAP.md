@@ -50,7 +50,7 @@ Done on this branch.
 
 Still unknown. Do not invent them.
 
-1. **GoDaddy duties** — the export has titles and dates only. Do not write responsibilities.
+1. **GoDaddy duties** — the export has titles and dates only. Do not write responsibilities. Juan is to give 3 or 4 impact bullets per GoDaddy role (what he built, for whom, and a number where he has one, with nothing unreleased or internal); they go in `bullets` on `godaddy-senior` and `godaddy-ii`.
 2. **Hibiscus Club** — no dates or launch details on the card. Add them only if Juan gives them.
 3. **LynStore code** — the live site is https://lynstore.netlify.app/. `JuanSebastianM/lynstore` did not resolve on 2026-10-28.
 4. **Prefectura de Pichincha URL** — LinkedIn does not give one.
@@ -63,3 +63,6 @@ Still unknown. Do not invent them.
 11. **AI copy** — the framing in `ai` (`src/data/profile.ts`) is Claude’s suggestion. The tools and uses are Juan’s.
 12. **Position “fit” lines** — the one-liners on each lineup card are Claude’s. Juan can rewrite them in `src/data/profile.ts`.
 13. **Cloudflare** — no account is connected. Juan has to run `npx wrangler login` himself.
+14. **AI essay** — the Notebook has no AI post yet. Juan writes it (for example, what Vulkra's evals caught); it is not drafted for him.
+15. **Vulkra demo** — no demo video or screenshots of a real plan on the case study yet. Juan records one if he wants it shown.
+16. **Hero, About, and case-study copy** — the 2026-12-12 wording is Claude's suggestion, built from Juan's own facts. He can rewrite it in `src/data/site.ts`, `src/data/profile.ts`, and `src/pages/projects/vulkra.astro`.

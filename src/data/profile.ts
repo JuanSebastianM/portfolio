@@ -15,7 +15,9 @@ export type Skill = {
 };
 
 export const about = [
-  'I’m a full-stack developer with a front-end background and strong problem-solving skills in TypeScript, React, Redux, Node.js, Express.js, GraphQL, and MongoDB.',
+  'I’m a senior software engineer at GoDaddy, where I’ve worked since May 2024. I came up through the front end: React, TypeScript, testing, and interfaces that work for everyone.',
+  'Now I build AI features end to end. My own app, Vulkra, writes fitness and nutrition plans with Claude, but code computes every number and checks every plan, and a second model reviews each one before anyone sees it.',
+  'I don’t trust an AI change because it looks better. I score it: a rubric, made-up test profiles, and a judge model, run before a change ships.',
 ];
 
 /**
@@ -24,7 +26,7 @@ export const about = [
  */
 export const ai = {
   kicker: 'AI in the loop',
-  lede: 'I build with AI in the loop, from the first plan to the last refactor.',
+  lede: 'I ship AI features from the interface to the evals that show they work. Right now that’s Vulkra, an AI fitness planner.',
   title: 'The assistant coach.',
   intro:
     'AI is part of how I work every day, not a side experiment. I reach for whichever model fits the job.',
@@ -124,63 +126,63 @@ export const startingXi: Skill[] = [
     y: '22%',
   },
   {
-    name: 'JavaScript',
-    fit: 'Carries everything forward. Every other tool on this pitch compiles to it or runs on it.',
-    short: 'JavaScript',
+    name: 'Node.js',
+    fit: 'Carries the same language to the server: APIs, workers, and scripts.',
+    short: 'Node.js',
     pos: 'LCM',
     line: 'mid',
     x: '26%',
     y: '40%',
   },
   {
-    name: 'AWS',
-    fit: 'Connects the back line to the front: hosting, storage, and the services in between.',
-    short: 'AWS',
+    name: 'Claude API',
+    fit: 'Sets the play: reads, writes, and calls tools, while code decides every number and verdict.',
+    short: 'Claude API',
     pos: 'CM',
     line: 'mid',
     x: '50%',
     y: '44%',
   },
   {
-    name: 'Jest',
-    fit: 'Wins the ball back. Tests catch regressions before they turn into goals against.',
-    short: 'Jest',
+    name: 'Evals and LLM-as-judge',
+    fit: 'Wins the ball back. A rubric, test cases, and a judge model show whether a change made the AI better or worse.',
+    short: 'Evals',
     pos: 'RCM',
     line: 'mid',
     x: '74%',
     y: '40%',
   },
   {
-    name: 'HTML',
-    fit: 'Holds the flank. Semantic structure is the base every page builds on.',
-    short: 'HTML',
+    name: 'Supabase (Postgres)',
+    fit: 'Holds the data line: Postgres with row-level security on every table.',
+    short: 'Supabase',
     pos: 'LB',
     line: 'def',
     x: '14%',
     y: '66%',
   },
   {
-    name: 'CSS',
-    fit: 'Keeps the shape. Layout and style hold the page together.',
-    short: 'CSS',
+    name: 'AWS',
+    fit: 'Keeps the shape at the back: hosting, storage, and the services in between.',
+    short: 'AWS',
     pos: 'LCB',
     line: 'def',
     x: '38%',
     y: '70%',
   },
   {
-    name: 'React Testing Library',
-    fit: 'Reads danger the way a user would: tests what people see and click.',
-    short: 'Testing Lib',
+    name: 'Jest',
+    fit: 'Reads danger early. Unit tests catch regressions before they turn into goals against.',
+    short: 'Jest',
     pos: 'RCB',
     line: 'def',
     x: '62%',
     y: '70%',
   },
   {
-    name: 'Bootstrap',
-    fit: 'Quick to cover ground with ready-made layout and components.',
-    short: 'Bootstrap',
+    name: 'React Testing Library',
+    fit: 'Covers the flank the way a user would: tests what people see and click.',
+    short: 'Testing Lib',
     pos: 'RB',
     line: 'def',
     x: '86%',
@@ -199,9 +201,36 @@ export const startingXi: Skill[] = [
 
 export const bench: Skill[] = [
   {
+    name: 'Cloudflare Workers',
+    fit: 'Comes on to run code close to the user, with no server to look after.',
+    short: 'Workers',
+    pos: 'SUB',
+    line: 'mid',
+    x: '0',
+    y: '0',
+  },
+  {
     name: 'Accessibility',
     fit: 'Makes sure everyone can play. Keyboard, screen reader, and contrast.',
     short: 'Accessibility',
+    pos: 'SUB',
+    line: 'mid',
+    x: '0',
+    y: '0',
+  },
+  {
+    name: 'JavaScript',
+    fit: 'Every other tool on this pitch compiles to it or runs on it.',
+    short: 'JavaScript',
+    pos: 'SUB',
+    line: 'mid',
+    x: '0',
+    y: '0',
+  },
+  {
+    name: 'HTML and CSS',
+    fit: 'Semantic structure and layout, the base every page builds on.',
+    short: 'HTML/CSS',
     pos: 'SUB',
     line: 'mid',
     x: '0',
@@ -220,6 +249,15 @@ export const bench: Skill[] = [
     name: 'Responsive Web Design',
     fit: 'Fits any pitch size, from a phone to a wide screen.',
     short: 'Responsive',
+    pos: 'SUB',
+    line: 'mid',
+    x: '0',
+    y: '0',
+  },
+  {
+    name: 'Bootstrap',
+    fit: 'Quick to cover ground with ready-made layout and components.',
+    short: 'Bootstrap',
     pos: 'SUB',
     line: 'mid',
     x: '0',
@@ -247,6 +285,10 @@ export type ExperienceItem = {
   projects?: ExperienceProject[];
 };
 
+/**
+ * GoDaddy roles have no bullets yet: the export has titles and dates only, and duties are never invented.
+ * Juan adds 3–4 impact bullets per role himself (docs/ROADMAP.md, TODO(content) #1).
+ */
 export const experience: ExperienceItem[] = [
   {
     id: 'godaddy-senior',
@@ -331,12 +373,6 @@ export type Certification = {
 
 export const certifications: Certification[] = [
   {
-    name: 'AWS Certified Cloud Practitioner',
-    issuer: 'Amazon Web Services (AWS)',
-    issued: 'Nov 2022',
-    expired: 'Nov 2025',
-  },
-  {
     name: 'Scrum Foundation Professional Certificate (SFPC)',
     issuer: 'Certiprof',
     issued: 'Feb 2022',
@@ -350,6 +386,13 @@ export const certifications: Certification[] = [
     name: 'Curso Gratis de Programación Básica',
     issuer: 'Platzi',
     issued: 'Jun 2021',
+  },
+  /** Expired, so it sits last. */
+  {
+    name: 'AWS Certified Cloud Practitioner',
+    issuer: 'Amazon Web Services (AWS)',
+    issued: 'Nov 2022',
+    expired: 'Nov 2025',
   },
 ];
 

@@ -81,11 +81,17 @@ export default function ProjectGrid({
               <h3>{project.name}</h3>
               <p>{project.summary}</p>
               <div className="link-row">
-                {project.links.map((link) => (
-                  <a key={link.href} href={link.href} target="_blank" rel="noreferrer">
-                    {link.label}
-                  </a>
-                ))}
+                {project.links.map((link) =>
+                  link.href.startsWith('/') ? (
+                    <a key={link.href} href={link.href}>
+                      {link.label}
+                    </a>
+                  ) : (
+                    <a key={link.href} href={link.href} target="_blank" rel="noreferrer">
+                      {link.label}
+                    </a>
+                  ),
+                )}
               </div>
             </div>
           </article>
