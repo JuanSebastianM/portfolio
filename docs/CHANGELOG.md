@@ -2,10 +2,10 @@
 
 ## 2026-12-12
 
-- Added by Claude: Repositioned the site for AI engineering roles, at Juan's request. The hero headline is now “Senior Software Engineer at GoDaddy. I build AI products people can trust.”, the lede names Vulkra, the first button opens the Vulkra case study, and the Stack fact reads “React, TypeScript, Node.js, Claude API”. The page title still leaves out the employer.
+- Added by Claude: Repositioned the site for AI engineering roles, at Juan's request. The hero now reads “Senior Software Engineer at GoDaddy.”, then “I build AI products people can trust.” on its own line, then a lede that names Vulkra. The first button opens the Vulkra case study, and the Stack fact reads “React, TypeScript, Node.js, AWS”. The page title still leaves out the employer.
 - Added by Claude: Rewrote the About section (three short paragraphs) and its heading, “Senior engineer, building AI features end to end.”
 - Added by Claude: Added Vulkra as the first project, with a card image taken from vulkra.app, and a case study at `/projects/vulkra`: the problem, how a plan is made, guardrails, eval results, a failure the evals caught, trade-offs, and code on request.
-- Added by Claude: The Starting XI now has Node.js, the Claude API, Evals and LLM-as-judge, Supabase, AWS, Jest, React Testing Library, TypeScript, React, Next.js, and Git. Cloudflare Workers, JavaScript, and HTML and CSS joined the bench; Bootstrap moved there too.
+- Added by Claude: The Starting XI now has TypeScript, React, Next.js, Node.js, AWS, Evals and LLM-as-judge, Supabase, Cloudflare Workers, Jest, React Testing Library, and Git. JavaScript and HTML and CSS joined the bench; Bootstrap moved there too. Juan asked not to list the Claude API as a skill: it reads as a vendor, not a skill.
 - Added by Claude: The expired AWS certificate moved to the bottom of the list.
 - Added by Claude: Added a 1200x630 share image (`public/og.png`, made by `scripts/og-image.mjs`) as the default for social previews, in place of the favicon.
 - Added by Claude: Project links that start with `/` open in the same tab.

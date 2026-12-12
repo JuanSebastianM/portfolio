@@ -135,9 +135,9 @@ export const startingXi: Skill[] = [
     y: '40%',
   },
   {
-    name: 'Claude API',
-    fit: 'Sets the play: reads, writes, and calls tools, while code decides every number and verdict.',
-    short: 'Claude API',
+    name: 'AWS',
+    fit: 'Connects the back line to the front: hosting, storage, and the services in between.',
+    short: 'AWS',
     pos: 'CM',
     line: 'mid',
     x: '50%',
@@ -162,9 +162,9 @@ export const startingXi: Skill[] = [
     y: '66%',
   },
   {
-    name: 'AWS',
-    fit: 'Keeps the shape at the back: hosting, storage, and the services in between.',
-    short: 'AWS',
+    name: 'Cloudflare Workers',
+    fit: 'Keeps the shape at the back: runs the API close to the user, with no server to look after.',
+    short: 'Workers',
     pos: 'LCB',
     line: 'def',
     x: '38%',
@@ -200,15 +200,6 @@ export const startingXi: Skill[] = [
 ];
 
 export const bench: Skill[] = [
-  {
-    name: 'Cloudflare Workers',
-    fit: 'Comes on to run code close to the user, with no server to look after.',
-    short: 'Workers',
-    pos: 'SUB',
-    line: 'mid',
-    x: '0',
-    y: '0',
-  },
   {
     name: 'Accessibility',
     fit: 'Makes sure everyone can play. Keyboard, screen reader, and contrast.',

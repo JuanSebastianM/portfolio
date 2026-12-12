@@ -209,7 +209,7 @@ Added by Claude: Every fact on the case study comes from the Vulkra repo (README
 
 ### Lineup
 
-Added by Claude: The lineup now shows the AI tools Juan uses in Vulkra (the Claude API, evals with a judge model, Supabase) in place of HTML, CSS, Bootstrap, and JavaScript, which moved to the bench. No RAG or embeddings: Vulkra doesn't use them, so they aren't claimed. The fit lines still describe the tool, not a skill level.
+Added by Claude: The lineup now shows tools Juan uses in Vulkra (evals with a judge model, Supabase, Cloudflare Workers) in place of HTML, CSS, Bootstrap, and JavaScript, which moved to the bench. Juan didn't want the Claude API listed as a skill, so no single model vendor appears in the lineup or the Stack fact. No RAG or embeddings: Vulkra doesn't use them, so they aren't claimed. The fit lines still describe the tool, not a skill level.
 
 ### Share image
 

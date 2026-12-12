@@ -17,7 +17,9 @@ export const identity = {
   linkedin: 'https://www.linkedin.com/in/juan-sebastian-mendoza-perez',
   /** Verbatim GitHub profile bio, snapshot 2026-10-28. */
   githubBio: 'Software Developer specialized in Front End | TypeScript, React, AWS.',
-  headline: 'Senior Software Engineer at GoDaddy. I build AI products people can trust.',
+  headline: 'Senior Software Engineer at GoDaddy.',
+  /** Shown on its own line under the headline. */
+  tagline: 'I build AI products people can trust.',
   description:
-    'Juan Sebastián Mendoza is a senior software engineer at GoDaddy in Colombia who builds AI features end to end, from the interface to the evals. React, TypeScript, Node.js, and the Claude API.',
+    'Juan Sebastián Mendoza is a senior software engineer at GoDaddy in Colombia who builds AI features end to end, from the interface to the evals. React, TypeScript, Node.js, and AWS.',
 } as const;

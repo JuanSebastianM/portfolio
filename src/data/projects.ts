@@ -76,7 +76,7 @@ export const projects: Project[] = [
     slug: 'vulkra',
     name: 'Vulkra',
     role: 'Personal project',
-    language: 'TypeScript · Claude API',
+    language: 'TypeScript',
     featured: true,
     image: '/images/projects/vulkra.webp',
     imageAlt: 'The Vulkra home page, “Your scan. Your plan. In minutes.”, next to a sample day of meals and a workout',
