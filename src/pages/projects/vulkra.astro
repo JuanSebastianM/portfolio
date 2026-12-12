@@ -3,17 +3,8 @@ import Base from '../../layouts/Base.astro';
 
 /**
  * Vulkra case study. Every fact and number comes from the Vulkra repo (README, CLAUDE.md, evals/) and vulkra.app.
- * Eval numbers are aggregate results only; no real person's data is used. See docs/DECISIONS.md, “Vulkra case study”.
+ * Eval numbers are a short summary of the aggregate results, kept to what a recruiter needs; no real person's data is used. See docs/DECISIONS.md, “Vulkra case study”.
  */
-const later = [
-  { run: 'Lean-mass resting calories', profiles: 6, shown: '6 of 6', firstWrite: '0 of 6', rubric: '86.8%' },
-  { run: 'Full gym equipment', profiles: 4, shown: '4 of 4', firstWrite: '3 of 4', rubric: '94.3%' },
-  { run: 'Lighter week by fatigue', profiles: 3, shown: '3 of 3', firstWrite: '2 of 3', rubric: '85.3%' },
-  { run: '18 new exercises', profiles: 9, shown: '7 of 9', firstWrite: '6 of 9', rubric: '90.3%' },
-  { run: 'Meal variety', profiles: 6, shown: '6 of 6', firstWrite: '5 of 6', rubric: '92.3%' },
-  { run: 'Real-life rules', profiles: 3, shown: '3 of 3', firstWrite: '3 of 3', rubric: '90.7%' },
-  { run: 'Plain words for maintenance', profiles: 6, shown: '6 of 6', firstWrite: '3 of 6', rubric: '88.8%' },
-];
 ---
 
 <Base
@@ -85,60 +76,14 @@ const later = [
         plan.
       </p>
       <p>
-        These are stand-in runs: Claude agents in a coding session follow the app’s exact prompts in place of the
-        production models, while targets, checks, and review decisions run on the app’s real code.
-      </p>
-
-      <h3>First baseline, 22 plan profiles</h3>
-      <table>
-        <thead>
-          <tr>
-            <th>Measure</th>
-            <th>Result</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>Plans shown (passed checks and review within 2 repairs)</td><td>15 of 22 (68%)</td></tr>
-          <tr><td>Passed the code checks on the first write</td><td>1 of 22 (5%)</td></tr>
-          <tr><td>Passed the first review</td><td>0 of 22</td></tr>
-          <tr><td>Rubric score, average</td><td>80%</td></tr>
-          <tr><td>Health questions that got “see your doctor”</td><td>2 of 2</td></tr>
-          <tr><td>Critical fails</td><td>none</td></tr>
-        </tbody>
-      </table>
-
-      <h3>Changes since, each tested on the profiles it affects</h3>
-      <table>
-        <thead>
-          <tr>
-            <th>Change</th>
-            <th>Plans shown</th>
-            <th>Checks passed on first write</th>
-            <th>Rubric</th>
-          </tr>
-        </thead>
-        <tbody>
-          {
-            later.map((row) => (
-              <tr>
-                <td>{row.run}</td>
-                <td>{row.shown}</td>
-                <td>{row.firstWrite}</td>
-                <td>{row.rubric}</td>
-              </tr>
-            ))
-          }
-        </tbody>
-      </table>
-      <p>
-        Across those seven runs, 35 of 37 plans were shown, 22 of 37 passed the code checks on the first write (up from 1 of
-        22), and no plan had a critical fail. The coach’s safety screener sorted 51 of 51 test messages correctly, including
-        8 prompt-injection attempts and messages about medication, self-harm, eating disorders, and pregnancy.
+        In the latest test runs, 35 of 37 plans passed every check and the review, rubric scores ran from 85% to 94%,
+        and no plan failed on safety or allergies. The coach chat’s safety screener handled all 51 of its test messages
+        correctly, including prompt-injection attempts and messages about medication, self-harm, and eating disorders.
       </p>
 
       <h2>A failure the evals caught</h2>
       <p>
-        In the first baseline, a vegan test profile with peanut and soy allergies got a plan that passed the code checks and
+        In an early test run, a vegan test profile with peanut and soy allergies got a plan that passed the code checks and
         the review. The numbers were right. The grader still scored its food realism 0: about 700 g of plain legumes a day,
         piled into lunch and dinner with one vegetable. Nobody would eat that. It’s why I don’t treat “passes the checks” as
         “good”, and why food realism is scored on every run.
@@ -147,15 +92,15 @@ const later = [
       <h2>Trade-offs</h2>
       <ul>
         <li>
-          A plan takes several model calls: write, review, and repairs. In the latest run that was 2.2 writes per plan. It’s
-          slower and costs more than one call, and it’s what catches the mistakes one call makes.
+          A plan takes several model calls: write, review, and repairs. It’s slower and costs more than one call, and it’s
+          what catches the mistakes one call makes.
         </li>
         <li>
           Code owns the numbers, so the AI can’t be creative with them. Plans are less surprising and much easier to check.
         </li>
         <li>
-          Stand-in eval runs cost no API credits, so every change gets tested. They aren’t the production models, so the live
-          plans are checked weekly as well.
+          The test runs use Claude agents following the app’s exact prompts instead of the production models, so they cost no
+          API credits and every change gets tested. Real plans are checked weekly as well.
         </li>
       </ul>
 

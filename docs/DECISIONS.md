@@ -207,6 +207,8 @@ Added by Claude: Nothing about GoDaddy was added beyond what was already there. 
 
 Added by Claude: Every fact on the case study comes from the Vulkra repo (README, CLAUDE.md, `evals/README.md`, `evals/results/`) or vulkra.app. Eval numbers are copied from the aggregate result files and labelled as stand-in runs, as the Vulkra repo labels them. No real person's data is used. Model names are left out; the page says “a second Claude model”. The repository is private, so the card has no Code link and the page offers a walkthrough instead.
 
+Added by Claude: Juan asked to keep only what a recruiter should know, so competitors and Vulkra users see less. The page keeps how a plan is made, the guardrails, one summary of recent eval results, and the failure the evals caught. The run-by-run table, the names of each change, and the early first-baseline numbers are left out.
+
 ### Lineup
 
 Added by Claude: The lineup now shows tools Juan uses in Vulkra (evals with a judge model, Supabase, Cloudflare Workers) in place of HTML, CSS, Bootstrap, and JavaScript, which moved to the bench. Juan didn't want the Claude API listed as a skill, so no single model vendor appears in the lineup or the Stack fact. No RAG or embeddings: Vulkra doesn't use them, so they aren't claimed. The fit lines still describe the tool, not a skill level.
