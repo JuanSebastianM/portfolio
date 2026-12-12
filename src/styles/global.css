@@ -1409,6 +1409,15 @@ html[data-motion='on'] .lineup-hint:not(.is-used) .lineup-hint-dot {
   perspective: 1200px;
 }
 
+.earlier-work {
+  margin: 1.2rem 0 0;
+  color: var(--muted);
+}
+
+.earlier-work strong {
+  color: var(--ink);
+}
+
 .post-grid {
   display: grid;
   gap: 1rem;

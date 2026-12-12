@@ -19,7 +19,7 @@ Read these before editing:
 - Blog posts use frontmatter `title`, `subtitle`, `date`, `slug`, `tags`, `coverImage`. Do not put the old publishing-platform name anywhere under `src/`. `npm run check` fails if that string appears.
 - Light is the green/white palette. Dark is blue/garnet. Do not add club crests or text tabs for clubs.
 - `data-motion` gates animation. The site has no sound. Juan asked for the ambience to be removed; do not add audio back.
-- The projects page lists Vulkra, Hibiscus Club, and LynStore only, in that order. Vulkra comes first and has a case study at `/projects/vulkra`; its repository is private, so it has no Code link, and its numbers come only from the aggregate files in the Vulkra repo's `evals/results/`. Hibiscus Club links to the live game and its public repository. The site has no Education section.
+- The projects page has two cards, Vulkra then Hibiscus Club, and one “Earlier work” line for LynStore under them. Vulkra comes first and has a case study at `/projects/vulkra`; its repository is private, so it has no Code link, and its numbers come only from the aggregate files in the Vulkra repo's `evals/results/`. Hibiscus Club links to the live game and its public repository. The site has no Education section.
 - Categories are derived in `src/lib/posts.ts`. Do not treat that map as something Juan wrote.
 - Club colors are fan palettes. Do not add official crests or trademarks.
 - Respect `prefers-reduced-motion`. The 3D pitch (`PitchBallCanvas.tsx`) stays off for reduced motion, narrow screens, and Save-Data, and the SVG pitch shows instead.

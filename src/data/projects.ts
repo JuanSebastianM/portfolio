@@ -102,16 +102,4 @@ export const projects: Project[] = [
       { label: 'Code', href: 'https://github.com/JuanSebastianM/hibiscus-club' },
     ],
   },
-  {
-    slug: 'lynstore',
-    name: 'LynStore',
-    role: 'Freelance',
-    language: 'React',
-    featured: true,
-    image: '/images/projects/lynstore.webp',
-    imageAlt: 'Browser screenshot of the LynStore site',
-    summary:
-      'Website for a local business, October 2021 to January 2022. Built with React and styled-components. It reduced the administrators’ daily workload.',
-    links: [{ label: 'Live', href: 'https://lynstore.netlify.app/' }],
-  },
 ];
