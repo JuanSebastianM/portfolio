@@ -9,6 +9,7 @@
 - Added by Claude: The expired AWS certificate moved to the bottom of the list.
 - Added by Claude: Added a 1200x630 share image (`public/og.png`, made by `scripts/og-image.mjs`) as the default for social previews, in place of the favicon.
 - Added by Claude: Project links that start with `/` open in the same tab.
+- Added by Claude: Fixed project cards running past the right edge on phones (Juan saw it on an iPhone). The card grid now uses `minmax(0, 1fr)` columns and the cards and their screenshots can shrink below the image's own width.
 
 ## 2026-11-21
 

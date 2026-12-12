@@ -1292,7 +1292,17 @@ html[data-motion='on'] .lineup-hint:not(.is-used) .lineup-hint-dot {
 
 .project-grid {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
+}
+
+/* Grid items default to min-width: auto, so a wide screenshot could push a
+   card past the edge of a phone screen (Safari sizes it from the image's own
+   1200px width). min-width: 0 lets each card shrink to the column. */
+.project-grid > *,
+.tilt-scene,
+.project-card {
+  min-width: 0;
 }
 
 .project-card {
@@ -1305,7 +1315,9 @@ html[data-motion='on'] .lineup-hint:not(.is-used) .lineup-hint-dot {
 .project-card .shot {
   aspect-ratio: 16 / 9;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   place-items: center;
+  overflow: hidden;
   background:
     linear-gradient(160deg, color-mix(in srgb, var(--accent) 22%, var(--elev)), var(--elev));
   border-bottom: 1px solid var(--line);
@@ -1325,7 +1337,10 @@ html[data-motion='on'] .lineup-hint:not(.is-used) .lineup-hint-dot {
 }
 
 .project-card img {
+  display: block;
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
   height: 100%;
   object-fit: cover;
   object-position: top;
@@ -1350,6 +1365,7 @@ html[data-motion='on'] .lineup-hint:not(.is-used) .lineup-hint-dot {
 .project-card p {
   margin: 0;
   color: var(--muted);
+  overflow-wrap: anywhere;
 }
 
 .meta-row,
@@ -1884,7 +1900,7 @@ label.field {
 
 @media (min-width: 1024px) {
   .project-grid.home-grid {
-    grid-template-columns: 1.2fr 1fr;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
   }
 
   .project-grid.home-grid .project-card:first-child {
