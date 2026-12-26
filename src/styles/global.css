@@ -1313,6 +1313,8 @@ html[data-motion='on'] .lineup-hint:not(.is-used) .lineup-hint-dot {
 }
 
 .project-card .shot {
+  /* Without this the full-height card squashes the image and leaves a gap below the text. */
+  flex: none;
   aspect-ratio: 16 / 9;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -1908,12 +1910,15 @@ label.field {
 }
 
 @media (min-width: 1024px) {
-  .project-grid.home-grid {
-    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  .project-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+}
 
-  .project-grid.home-grid .project-card:first-child {
-    grid-row: span 2;
+/* Two columns with an odd number of cards: the last one fills the row. */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .project-grid > :last-child:nth-child(odd) {
+    grid-column: 1 / -1;
   }
 }
 

@@ -103,5 +103,5 @@ In the penalty view the keeper wears `--keeper` (yellow in light mode, `--accent
 ## Layout
 
 - Content width `min(1120px, 100% - 2rem)`.
-- Mobile first. The lineup becomes a pitch at `768px`. Home project grid becomes a bento at `1024px`.
+- Mobile first. The lineup becomes a pitch at `768px`. Project cards go to two columns at `768px` (an odd last card fills its row) and three at `1024px`.
 - Focus visible is a 2px accent outline. Skip link targets `#main`.
