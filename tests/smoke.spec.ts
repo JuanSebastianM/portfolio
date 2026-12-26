@@ -27,7 +27,7 @@ for (const theme of themes) {
         const heading = page.getByRole('heading', { level: 1, name: /Juan Sebastián Mendoza/ });
         await expect(heading).toBeVisible();
         await expect(page.getByRole('link', { name: 'See the work' })).toBeVisible();
-        const about = page.getByRole('heading', { name: 'Full-stack, with a front-end background.' });
+        const about = page.getByRole('heading', { name: 'Senior engineer, building AI features end to end.' });
         await expect(about).toBeVisible();
         const opacity = await about.evaluate((element) => {
           let node: HTMLElement | null = element as HTMLElement;

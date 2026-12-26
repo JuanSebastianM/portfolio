@@ -218,3 +218,9 @@ Added by Claude: The lineup now shows tools Juan uses in Vulkra (evals with a ju
 Added by Claude: Social previews used the 32-pixel favicon, which shows as a blank or tiny card. `public/og.png` is a 1200x630 image in the dark palette with the name, “Senior Software Engineer”, and one line on AI work, and no employer name, matching the page title rule. It is rendered once by `scripts/og-image.mjs` with sharp, which is already a dev dependency.
 
 Added by Claude: LynStore became one “Earlier work” line instead of a card (2026-12-12). Juan said it is a few years old and nobody uses it anymore, and a recruiter at an AI company reads the projects page as what he can build today. It still appears in the experience log under the freelance role.
+
+## 2026-12-26
+
+### Pinguix
+
+Added by Claude: Pinguix is Juan's multiplayer DJ game. The card says only what the game's README and code show today (shared street, seven venues, taking the booth, Three.js, Rust compiled to WebAssembly, Durable Objects, two languages), not the wider plans in its build spec. It comes second, before Hibiscus Club, at Juan's request. Its repository is private, so there is no Code link.

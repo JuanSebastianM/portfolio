@@ -2,6 +2,7 @@
  * The only projects Juan wants on the site.
  * Vulkra is his AI fitness planner and leads the list, with a case study at /projects/vulkra (its repo is private, so no Code link).
  * LynStore is the shipped freelance site. Hibiscus Club is his browser game, linked to the live game and its public repository.
+ * Pinguix is his multiplayer DJ game at pinguix.club (its repo is private, so no Code link).
  * Devsu client work stays in the experience log, not here.
  */
 
@@ -86,6 +87,18 @@ export const projects: Project[] = [
       { label: 'Case study', href: '/projects/vulkra' },
       { label: 'Live', href: 'https://vulkra.app' },
     ],
+  },
+  {
+    slug: 'pinguix',
+    name: 'Pinguix',
+    role: 'Personal project',
+    language: 'TypeScript',
+    featured: true,
+    image: '/images/projects/pinguix.webp',
+    imageAlt: 'A penguin DJ on the arena stage in Pinguix, with light beams, fire jets, and a crowd of dressed-up penguins',
+    summary:
+      'A multiplayer browser game where penguins play DJ sets, dress up, and dance together. Walk one shared 3D street, step into any of seven venues, and take the booth to mix for everyone inside. Built with Three.js, a Rust audio engine compiled to WebAssembly, and Cloudflare Durable Objects, in English and Colombian Spanish.',
+    links: [{ label: 'Play', href: 'https://pinguix.club' }],
   },
   {
     slug: 'hibiscus-club',
