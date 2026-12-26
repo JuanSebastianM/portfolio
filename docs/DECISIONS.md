@@ -223,4 +223,4 @@ Added by Claude: LynStore became one “Earlier work” line instead of a card (
 
 ### Pinguix
 
-Added by Claude: Pinguix is Juan's multiplayer DJ game. The card says only what the game's README and code show today (shared street, seven venues, taking the booth, Three.js, Rust compiled to WebAssembly, Durable Objects, two languages), not the wider plans in its build spec. It comes third because Juan asked for Hibiscus Club second. Its repository is private, so there is no Code link.
+Added by Claude: Pinguix is Juan's multiplayer DJ game. The card says only what the game's README and code show today (shared street, seven venues, taking the booth, Three.js, Rust compiled to WebAssembly, Durable Objects, two languages), not the wider plans in its build spec. It comes second, before Hibiscus Club, at Juan's request. Its repository is private, so there is no Code link.

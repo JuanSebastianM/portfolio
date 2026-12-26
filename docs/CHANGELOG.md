@@ -2,7 +2,7 @@
 
 ## 2026-12-26
 
-- Added by Claude: Added Pinguix as the third project card, on the home page and `/projects`, at Juan's request. The image is an in-game shot of the arena (`public/images/projects/pinguix.webp`, cropped from `docs/world/playable.jpg` in the Pinguix repo), and the card has a Play link to https://pinguix.club.
+- Added by Claude: Added Pinguix as the second project card, before Hibiscus Club, on the home page and `/projects`, at Juan's request. The image is an in-game shot of the arena (`public/images/projects/pinguix.webp`, cropped from `docs/world/playable.jpg` in the Pinguix repo), and the card has a Play link to https://pinguix.club.
 - Added by Claude: Project cards sit three across on desktop, so three cards leave no hole. Card images no longer get squashed, which had left blank space under the text.
 - Added by Claude: The smoke test looks for the current About heading; it had failed since the 2026-12-12 rewrite.
 

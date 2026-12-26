@@ -89,6 +89,18 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: 'pinguix',
+    name: 'Pinguix',
+    role: 'Personal project',
+    language: 'TypeScript',
+    featured: true,
+    image: '/images/projects/pinguix.webp',
+    imageAlt: 'A penguin DJ on the arena stage in Pinguix, with light beams, fire jets, and a crowd of dressed-up penguins',
+    summary:
+      'A multiplayer browser game where penguins play DJ sets, dress up, and dance together. Walk one shared 3D street, step into any of seven venues, and take the booth to mix for everyone inside. Built with Three.js, a Rust audio engine compiled to WebAssembly, and Cloudflare Durable Objects, in English and Colombian Spanish.',
+    links: [{ label: 'Play', href: 'https://pinguix.club' }],
+  },
+  {
     slug: 'hibiscus-club',
     name: 'Hibiscus Club',
     role: 'Personal project',
@@ -102,17 +114,5 @@ export const projects: Project[] = [
       { label: 'Play', href: 'https://hibiscus-club.jmendozaperez.workers.dev' },
       { label: 'Code', href: 'https://github.com/JuanSebastianM/hibiscus-club' },
     ],
-  },
-  {
-    slug: 'pinguix',
-    name: 'Pinguix',
-    role: 'Personal project',
-    language: 'TypeScript',
-    featured: true,
-    image: '/images/projects/pinguix.webp',
-    imageAlt: 'A penguin DJ on the arena stage in Pinguix, with light beams, fire jets, and a crowd of dressed-up penguins',
-    summary:
-      'A multiplayer browser game where penguins play DJ sets, dress up, and dance together. Walk one shared 3D street, step into any of seven venues, and take the booth to mix for everyone inside. Built with Three.js, a Rust audio engine compiled to WebAssembly, and Cloudflare Durable Objects, in English and Colombian Spanish.',
-    links: [{ label: 'Play', href: 'https://pinguix.club' }],
   },
 ];
