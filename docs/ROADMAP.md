@@ -50,7 +50,7 @@ Done on this branch.
 
 Still unknown. Do not invent them.
 
-1. **GoDaddy duties** — the export has titles and dates only. Do not write responsibilities. Juan is to give 3 or 4 impact bullets per GoDaddy role (what he built, for whom, and a number where he has one, with nothing unreleased or internal); they go in `bullets` on `godaddy-senior` and `godaddy-ii`.
+1. **GoDaddy duties** — done 2026-12-29. Juan approved the bullets on `godaddy-senior` and `godaddy-ii`.
 2. **Hibiscus Club** — no dates or launch details on the card. Add them only if Juan gives them.
 3. **LynStore code** — the live site is https://lynstore.netlify.app/. `JuanSebastianM/lynstore` did not resolve on 2026-10-28.
 4. **Prefectura de Pichincha URL** — LinkedIn does not give one.

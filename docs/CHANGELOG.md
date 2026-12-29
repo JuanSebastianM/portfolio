@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-29
+
+- Added by Claude: Added highlights to both GoDaddy roles and one sentence to About, in wording Juan approved.
+- Added by Claude: The Vulkra case study no longer gives a fixed number of test profiles, which had gone out of date.
+
 ## 2026-12-26
 
 - Added by Claude: Added Pinguix as the second project card, before Hibiscus Club, on the home page and `/projects`, at Juan's request. The image is an in-game shot of the arena (`public/images/projects/pinguix.webp`, cropped from `docs/world/playable.jpg` in the Pinguix repo), and the card has a Play link to https://pinguix.club.

@@ -224,3 +224,9 @@ Added by Claude: LynStore became one “Earlier work” line instead of a card (
 ### Pinguix
 
 Added by Claude: Pinguix is Juan's multiplayer DJ game. The card says only what the game's README and code show today (shared street, seven venues, taking the booth, Three.js, Rust compiled to WebAssembly, Durable Objects, two languages), not the wider plans in its build spec. It comes second, before Hibiscus Club, at Juan's request. Its repository is private, so there is no Code link.
+
+## 2026-12-29
+
+### GoDaddy highlights
+
+Added by Claude: Juan supplied his GoDaddy highlights and approved the wording, so the earlier “no bullets” rule no longer applies. Ask him before changing them.

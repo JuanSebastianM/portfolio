@@ -16,7 +16,7 @@ export type Skill = {
 
 export const about = [
   'I’m a senior software engineer at GoDaddy, where I’ve worked since May 2024. I came up through the front end: React, TypeScript, testing, and interfaces that work for everyone.',
-  'Now I build AI features end to end. My own app, Vulkra, writes fitness and nutrition plans with Claude, but code computes every number and checks every plan, and a second model reviews each one before anyone sees it.',
+  'Now I build AI features end to end. At GoDaddy, I led an AI agent that helps small businesses create ads. My own app, Vulkra, writes fitness and nutrition plans with Claude, but code computes every number and checks every plan, and a second model reviews each one before anyone sees it.',
   'I don’t trust an AI change because it looks better. I score it: a rubric, made-up test profiles, and a judge model, run before a change ships.',
 ];
 
@@ -277,8 +277,7 @@ export type ExperienceItem = {
 };
 
 /**
- * GoDaddy roles have no bullets yet: the export has titles and dates only, and duties are never invented.
- * Juan adds 3–4 impact bullets per role himself (docs/ROADMAP.md, TODO(content) #1).
+ * GoDaddy bullets use wording Juan approved. Ask him before changing them.
  */
 export const experience: ExperienceItem[] = [
   {
@@ -290,6 +289,12 @@ export const experience: ExperienceItem[] = [
     meta: 'Full-time · Remote · Colombia',
     kind: 'job',
     summary: 'Remote, Colombia. React, TypeScript, AWS, and Node.js.',
+    bullets: [
+      'Led an AI agent that helps small businesses create Google and Meta ads by chatting, from zero to launch-ready: front end, back end, account connections, and payments.',
+      'Led the move of GoDaddy’s Google ads to Google’s newer AI-driven campaigns, end to end and on time.',
+      'After that move, raised the share of submitted ads that go live by tracing failures and tracking them on a dashboard I built.',
+      'Made the ads app load faster and cut its unit tests from minutes to seconds, working with AI coding agents, then demoed it at a company tech talk.',
+    ],
   },
   {
     id: 'godaddy-ii',
@@ -300,6 +305,11 @@ export const experience: ExperienceItem[] = [
     meta: 'Full-time · Remote · Colombia',
     kind: 'job',
     summary: 'Remote, Colombia. React, TypeScript, AWS, and Node.js.',
+    bullets: [
+      'Led one-click Google ad creation with AI, which raised both the number of ads published and the share of customers who went on to publish one.',
+      'Led the editing and publishing part of an AI agent that writes blog posts.',
+      'Traced bugs in the company’s shared AI platform to their cause and proposed a prompt fix its team adopted.',
+    ],
   },
   {
     id: 'devsu',

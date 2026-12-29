@@ -43,7 +43,7 @@ The previous site was a single `index.html` plus `styles.css` and `main.js`. It 
 
 ## Content that is not filled in
 
-GoDaddy has no duty bullets. Prefectura has no URL. LynStore has no working GitHub repo in the snapshot. Credential IDs are omitted on purpose. The college essay is not a diploma.
+GoDaddy bullets use wording Juan approved. Prefectura has no URL. LynStore has no working GitHub repo in the snapshot. Credential IDs are omitted on purpose. The college essay is not a diploma.
 
 ## Run and build
 
