@@ -3,6 +3,7 @@
 ## 2026-12-29
 
 - Added by Claude: Added highlights to both GoDaddy roles and one sentence to About, in wording Juan approved.
+- Added by Claude: Added numbers to the performance line in the senior role, at Juan's request.
 - Added by Claude: The Vulkra case study no longer gives a fixed number of test profiles, which had gone out of date.
 
 ## 2026-12-26

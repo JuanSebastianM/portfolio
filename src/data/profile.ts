@@ -293,7 +293,7 @@ export const experience: ExperienceItem[] = [
       'Led an AI agent that helps small businesses create Google and Meta ads by chatting, from zero to launch-ready: front end, back end, account connections, and payments.',
       'Led the move of GoDaddy’s Google ads to Google’s newer AI-driven campaigns, end to end and on time.',
       'After that move, raised the share of submitted ads that go live by tracing failures and tracking them on a dashboard I built.',
-      'Made the ads app load faster and cut its unit tests from minutes to seconds, working with AI coding agents, then demoed it at a company tech talk.',
+      'Made the ads app load about 40% faster and cut its unit tests from about 5 minutes to 7 seconds, working with AI coding agents, then demoed it at a company tech talk.',
     ],
   },
   {
